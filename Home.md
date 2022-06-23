@@ -8,5 +8,5 @@ List of features needed for the minimum viable product, MVP
 [Database Schema](https://github.com/nullgar/sky-bnb/wiki/Database-Schema)
 Schema of the PostgresQL database
 
-[State Shape](#)
+[State Shape](https://github.com/nullgar/sky-bnb/wiki/State-Shape)
 Example of Shape of State (WIP)
