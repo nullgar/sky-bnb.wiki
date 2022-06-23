@@ -1,6 +1,6 @@
 # List of Project Features
 
-## 1. Location - Required 1st feature with Full CRUD
+## 1. Location - First Required Feature with Full CRUD
 Logged in owners can post new location
 Logged in owners can edit their own location
 Logged in owners can delete their own location
