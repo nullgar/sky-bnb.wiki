@@ -5,7 +5,7 @@ This project is a clone of [AirBnb](https://www.airbnb.com/), but in the world o
 [Feature List](https://github.com/nullgar/sky-bnb/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
 
-[Database Schema](#)
+[Database Schema](https://github.com/nullgar/sky-bnb/wiki/Database-Schema)
 Schema of the PostgresQL database
 
 [State Shape](#)
