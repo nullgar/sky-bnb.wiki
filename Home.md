@@ -1,4 +1,4 @@
-# Welcome to the Sky-Bnb wiki!
+# Welcome to the Sky-BnB wiki!
 
 This project is a clone of [AirBnb](https://www.airbnb.com/), but in the world of one of my favorite games of all time Skyrim. Sky-Bnb is a working clone (currently in progress) of AirBnb that will allow user to sign up, and make reservations of their favorite Skyrim locations.
 
