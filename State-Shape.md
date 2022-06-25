@@ -1,6 +1,6 @@
 # Working State Shape
 
-`store = {
+```store = {
     session: {},
     spots: {
         spotId: {
@@ -17,6 +17,6 @@
         },
         optionalOrderedList: []
     }
-}`
+}
 
 *This is a work in progress
