@@ -1,6 +1,7 @@
 # Schema of the PostgresQL database
 
-![Sky-BnbV2](https://user-images.githubusercontent.com/61948122/175617576-a66a10cb-8928-4fae-8f17-9a581a86853f.png)
+![Sky-BnbV3](https://user-images.githubusercontent.com/61948122/176315469-7b169862-3486-4bfa-8d53-d83113407697.png)
+
 
 
 
@@ -16,14 +17,14 @@ updatedAt | datetime | not null
 * username and email must have unique values
 
 
-## Reservation
+## Reviews
 column name | data type | details
 -- | -- | --
 id | int | not null, primary key
-locationId | int | not null
 userId | int | not null
-startDate | datetime | not null
-endDate | datetime | not null
+locationId | int | not null
+review | varchar | not null
+rating | 10 | not null
 createdAt | timestamp | not null
 updatedAt | timestamp | not null
 
@@ -59,5 +60,5 @@ updatedAt | timestamp | not null
 
 
 
-![Sky-Bnb](https://user-images.githubusercontent.com/61948122/175429221-ab1c8237-cb30-4261-b615-756cef349520.png)
-V1
+
+![Sky-BnbV2](https://user-images.githubusercontent.com/61948122/175617576-a66a10cb-8928-4fae-8f17-9a581a86853f.png)
