@@ -24,7 +24,7 @@ id | int | not null, primary key
 userId | int | not null
 locationId | int | not null
 review | varchar | not null
-rating | 10 | not null
+rating | int | not null
 createdAt | timestamp | not null
 updatedAt | timestamp | not null
 
@@ -32,7 +32,7 @@ updatedAt | timestamp | not null
 * userId references users.id
 * locationId references location.id
 
-* Images 
+## Images 
 column name | data type | details
 -- | -- | --
 id |int | not null, primary key
