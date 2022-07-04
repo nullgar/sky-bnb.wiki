@@ -48,7 +48,7 @@ column name | data type | details
 -- | -- | --
 id | int | not null, primary key
 userId |int| not null
-address |varchar| not null, unique
+address |varchar| not null
 city |varchar| not null
 state/hold |varchar| not null
 country |varchar| not null
@@ -59,6 +59,3 @@ updatedAt | timestamp | not null
 * userId references users.id
 
 
-
-
-![Sky-BnbV2](https://user-images.githubusercontent.com/61948122/175617576-a66a10cb-8928-4fae-8f17-9a581a86853f.png)
